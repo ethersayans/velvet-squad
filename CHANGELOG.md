@@ -5,3 +5,4 @@
 - 2026-03-29: add collection config
 - 2026-03-29: update contract compiler
 - 2026-04-10: bump dependency versions
+- 2026-04-10: optimize tokenURI loop
