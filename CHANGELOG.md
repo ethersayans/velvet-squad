@@ -7,3 +7,4 @@
 - 2026-04-10: bump dependency versions
 - 2026-04-10: optimize tokenURI loop
 - 2026-04-12: add frontend skeleton
+- 2026-04-13: update contract compiler
