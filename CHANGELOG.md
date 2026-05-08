@@ -11,3 +11,4 @@
 - 2026-04-13: add whitelist merkle verification
 - 2026-04-21: clean up unused imports
 - 2026-04-22: tweak gas limits in config
+- 2026-05-08: tweak gas limits in config
